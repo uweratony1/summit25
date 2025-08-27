@@ -1,0 +1,17 @@
+<img src="assets/images/speaker1.jpg" alt="Speaker">
+<!-- Summit24 -->
+<img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" class="card-img-top" alt="Summit24">
+
+<!-- Summit23 -->
+<img src="https://images.pexels.com/photos/414579/pexels-photo-414579.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" class="card-img-top" alt="Summit23">
+
+<!-- Summit22 -->
+<img src="https://images.pexels.com/photos/1187660/pexels-photo-1187660.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" class="card-img-top" alt="Summit22">
+<!-- Dr. Jane Smith -->
+<img src="https://images.unsplash.com/photo-1573496359144-b3b38d5c152e?crop=faces&fit=crop&w=200&h=200" class="card-img-top rounded-circle mx-auto mt-3" alt="Dr. Jane Smith" style="width: 150px; height: 150px; object-fit: cover;">
+
+<!-- Alex Johnson -->
+<img src="https://images.unsplash.com/photo-1507003211169-0a1d5851a51f?crop=faces&fit=crop&w=200&h=200" class="card-img-top rounded-circle mx-auto mt-3" alt="Alex Johnson" style="width: 150px; height: 150px; object-fit: cover;">
+
+<!-- Maria Lopez -->
+<img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=faces&fit=crop&w=200&h=200" class="card-img-top rounded-circle mx-auto mt-3" alt="Maria Lopez" style="width: 150px; height: 150px; object-fit: cover;">

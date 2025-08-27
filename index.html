@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Summit25 | Empowering Tomorrow</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <style>
+    :root {
+      --primary: #f46b3e;
+      --secondary: #00a868;
+      --dark: #0a101c;
+      --light: #1e293b;
+      --text: #e5e7eb;
+    }
+
+    body {
+      background-color: var(--dark);
+      color: var(--text);
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .navbar {
+      background-color: var(--dark);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+
+    .navbar-brand img {
+      height: 40px;
+    }
+
+    .nav-link {
+      color: #fff !important;
+      font-weight: 500;
+    }
+
+    .nav-link:hover {
+      color: var(--primary) !important;
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background-color: #d45a2c;
+    }
+
+    .btn-secondary {
+      background-color: var(--secondary);
+      border-color: var(--secondary);
+      color: white;
+    }
+
+    .btn-secondary:hover {
+      background-color: #008c54;
+    }
+
+    .hero {
+      background-image: url('https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      color: white;
+      text-align: center;
+      padding: 120px 0;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.6);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .section-title {
+      color: var(--primary);
+      text-align: center;
+      margin-bottom: 2rem;
+      font-size: 1.5rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .card {
+      background-color: var(--light);
+      border: none;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card-img-top {
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .badge {
+      background-color: var(--primary);
+      color: white;
+      font-size: 0.8rem;
+      padding: 0.3rem 0.7rem;
+      border-radius: 20px;
+    }
+
+    .icon-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 50px;
+      height: 50px;
+      background-color: var(--primary);
+      border-radius: 50%;
+      margin-bottom: 1rem;
+    }
+
+    .icon-box i {
+      color: white;
+      font-size: 1.2rem;
+    }
+
+    .counter {
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: white;
+    }
+
+    .counter-label {
+      font-size: 0.8rem;
+      color: #aaa;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .track-card {
+      border-top: 4px solid var(--primary);
+      margin-bottom: 2rem;
+      border-radius: 12px;
+      overflow: hidden;
+      background-color: var(--light);
+      padding: 1.5rem;
+    }
+
+    .track-icon {
+      width: 60px;
+      height: 60px;
+      background-color: rgba(255,255,255,0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1rem;
+    }
+
+    .track-icon i {
+      font-size: 1.5rem;
+      color: var(--primary);
+    }
+
+    .track-title {
+      color: white;
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    .track-list {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .track-list li {
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+    }
+
+    .track-list li::before {
+      content: "\f00c";
+      font-family: "Font Awesome 5 Free";
+      font-weight: 900;
+      color: var(--primary);
+      margin-right: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="https://via.placeholder.com/100x40?text=Summit+25" alt="Summit25 Logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#past-summits">Past Summits</a></li>
+          <li class="nav-item"><a class="nav-link" href="#audience">Audience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#speakers">Speakers</a></li>
+          <li class="nav-item"><a class="nav-link" href="#program">Program</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tickets">Tickets</a></li>
+        </ul>
+        <div class="d-flex">
+          <a href="#tickets" class="btn btn-primary me-2">Get Tickets</a>
+          <a href="#" class="btn btn-light">Sign In</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="row">
+          <div class="col-md-6">
+            <p class="mb-3">
+              <i class="fas fa-flag me-2"></i>
+              <strong>27th - 31st October, 2025</strong> | Tshimologong Digital<br>
+              Innovation Precinct, Johannesburg, South Africa
+            </p>
+            <h1 class="display-4 mb-4">
+              <span style="color: #f46b3e;">Empowering</span> <span style="color: #e53e3e;">Tomorrow</span>
+            </h1>
+            <p class="lead mb-4">
+              Tech Leadership for a Sustainable Africa, Leveraging Technology Across Sectors
+            </p>
+            <div class="d-flex gap-3">
+              <a href="#tickets" class="btn btn-primary">Get Your Tickets</a>
+              <a href="#" class="btn btn-light">Become sponsor</a>
+              <a href="#" class="btn btn-outline-light">Submit a paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Counters -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col-md-3">
+          <div class="counter">4</div>
+          <div class="counter-label">DAYS</div>
+        </div>
+        <div class="col-md-3">
+          <div class="counter">100+</div>
+          <div class="counter-label">SPEAKERS</div>
+        </div>
+        <div class="col-md-3">
+          <div class="counter">3</div>
+          <div class="counter-label">TRACKS</div>
+        </div>
+        <div class="col-md-3">
+          <div class="counter">5,000+</div>
+          <div class="counter-label">ATTENDEES</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <h2 class="section-title">Shaping Africa's Digital Future.</h2>
+          <p>
+            The Africa's Talking Tech Summit 2025 brings together innovators, industry leaders, developers, and entrepreneurs to collaborate on leveraging technology for a sustainable African future.
+          </p>
+          <p>
+            Beginning with an intensive hackathon on the first day, the summit continues with three days of inspiring talks, hands-on workshops, and strategic networking opportunities across three focused tracks.
+          </p>
+          <div class="row mt-4">
+            <div class="col-4">
+              <div class="icon-box">
+                <i class="fas fa-code"></i>
+              </div>
+              <h5>Hackathon</h5>
+              <small>Day 1 (Oct 27)</small>
+            </div>
+            <div class="col-4">
+              <div class="icon-box">
+                <i class="fas fa-microphone"></i>
+              </div>
+              <h5>Speaking Sessions</h5>
+              <small>Days 2-4 (Oct 28-31)</small>
+            </div>
+            <div class="col-4">
+              <div class="icon-box">
+                <i class="fas fa-users"></i>
+              </div>
+              <h5>Breakout Sessions</h5>
+              <small>Days 2-4 (Oct 28-31)</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <img src="https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" class="img-fluid rounded" alt="Summit Attendees">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Past Summits -->
+  <section id="past-summits" class="py-5">
+    <div class="container">
+      <h2 class="section-title">Recap of Past Summits</h2>
+      <p class="text-center mb-5">Experience the energy and innovation from our previous events that have shaped the African tech landscape.</p>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card">
+            <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" class="card-img-top" alt="Tech Summit 2024">
+            <div class="card-body">
+              <h5 class="card-title">Tech Summit 2024</h5>
+              <p class="card-text">Exploring digital transformation across the continent with over 800 attendees and 40 speakers.</p>
+              <a href="#" class="text-decoration-none text-secondary">Watch Highlights →</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="https://images.pexels.com/photos/1187660/pexels-photo-1187660.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" class="card-img-top" alt="Tech Summit 2023">
+            <div class="card-body">
+              <h5 class="card-title">Tech Summit 2023</h5>
+              <p class="card-text">Building resilient tech infrastructure with industry leaders from across Africa.</p>
+              <a href="#" class="text-decoration-none text-secondary">Watch Highlights →</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="https://images.pexels.com/photos/1601000/pexels-photo-1601000.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" class="card-img-top" alt="Mini-Summit 2022">
+            <div class="card-body">
+              <h5 class="card-title">Mini-Summit 2022</h5>
+              <p class="card-text">Connecting African startups with global investors and tech partners.</p>
+              <a href="#" class="text-decoration-none text-secondary">Watch Highlights →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Audience -->
+  <section id="audience" class="py-5">
+    <div class="container">
+      <h2 class="section-title">Target Audience</h2>
+      <p class="text-center mb-5">Join a diverse community of innovators and leaders shaping Africa’s technological future</p>
+
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="card p-4">
+            <div class="icon-box">
+              <i class="fas fa-signal"></i>
+            </div>
+            <h5>Telcos</h5>
+            <p>Telecommunications providers looking to innovate and expand digital services.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card p-4">
+            <div class="icon-box">
+              <i class="fas fa-user-tie"></i>
+            </div>
+            <h5>AT Customers</h5>
+            <p>Current customers exploring new solutions and integration possibilities.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card p-4">
+            <div class="icon-box">
+              <i class="fas fa-handshake"></i>
+            </div>
+            <h5>AT Partners</h5>
+            <p>Strategic partners collaborating on technology initiatives across Africa.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card p-4">
+            <div class="icon-box">
+              <i class="fas fa-code"></i>
+            </div>
+            <h5>Developers</h5>
+            <p>Software developers creating innovative solutions for African challenges.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Program / Tracks -->
+  <section id="program" class="py-5">
+    <div class="container">
+      <h2 class="section-title">Focus Areas</h2>
+      <h3 class="text-center mb-4">Breakout Session Tracks</h3>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="track-card">
+            <div class="track-icon">
+              <i class="fas fa-cloud"></i>
+            </div>
+            <h4 class="track-title">AI / ML / Cloud</h4>
+            <p>Exploring artificial intelligence, machine learning, and cloud technologies transforming African industries.</p>
+            <ul class="track-list">
+              <li>A solutions for African-specific challenges</li>
+              <li>Machine learning models with limited data</li>
+              <li>Cloud infrastructure for emerging markets</li>
+              <li>Edge computing for remote areas</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="track-card">
+            <div class="track-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <h4 class="track-title">Business / Growth</h4>
+            <p>Strategies for scaling technology businesses across African markets.</p>
+            <ul class="track-list">
+              <li>Funding and investment landscapes</li>
+              <li>Crowd engagement strategies</li>
+              <li>Building sustainable business models</li>
+              <li>Regulatory navigation and compliance</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="track-card">
+            <div class="track-icon">
+              <i class="fas fa-hashtag"></i>
+            </div>
+            <h4 class="track-title">Software Dev / Communities</h4>
+            <p>Best practices and emerging technologies for software development in Africa.</p>
+            <ul class="track-list">
+              <li>Building resilient applications</li>
+              <li>Developer community building</li>
+              <li>API design and implementation</li>
+              <li>Open source contributions</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tickets -->
+  <section id="tickets" class="py-5">
+    <div class="container">
+      <h2 class="section-title">Get Your Tickets</h2>
+      <p class="text-center mb-5">Choose the pass that fits your journey. Limited early bird pricing available!</p>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card text-center h-100">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-light text-dark w-50 mx-auto mb-2">EARLY BIRD</span>
+              <h4>Standard Pass</h4>
+              <h1 class="mb-4">$99</h1>
+              <ul class="list-unstyled mb-4">
+                <li>Access to all sessions</li>
+                <li>Lunch & coffee breaks</li>
+                <li>Networking events</li>
+                <li>Digital swag bag</li>
+              </ul>
+              <button class="btn btn-outline-primary mt-auto">Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card text-center h-100 border border-primary">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-primary w-50 mx-auto mb-2">POPULAR</span>
+              <h4>Full Access Pass</h4>
+              <h1 class="mb-4">$149</h1>
+              <ul class="list-unstyled mb-4">
+                <li>All sessions + workshops</li>
+                <li>Private networking lounge</li>
+                <li>Physical swag bag</li>
+                <li>Post-event recordings</li>
+              </ul>
+              <button class="btn btn-primary mt-auto">Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card text-center h-100">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-light text-dark w-50 mx-auto mb-2">VIP</span>
+              <h4>VIP Experience</h4>
+              <h1 class="mb-4">$249</h1>
+              <ul class="list-unstyled mb-4">
+                <li>Front-row seating</li>
+                <li>1-on-1 with speakers</li>
+                <li>Exclusive dinner</li>
+                <li>Personal concierge</li>
+              </ul>
+              <button class="btn btn-outline-primary mt-auto">Buy Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4">
+    <div class="container">
+      <p>&copy; 2025 Summit25. All rights reserved.</p>
+      <p>Contact: info@summit25.com</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
